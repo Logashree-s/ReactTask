@@ -1,0 +1,35 @@
+.main{
+    margin-left: 300px;
+    display: flex;
+    align-items: center;
+
+}
+.heading{
+    color: #0866FF;
+    margin-left: 50px;
+    font-size: 50px;
+}
+.top{
+    display: grid;
+    align-items: center;
+}
+
+.down{
+    display: grid;
+    /* grid-template-columns: repeat(2,1fr); */
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 40px;
+    padding: 50px;
+    width: 30%;
+    border-width:2px;
+}
+
+.box{
+    height: 40px;
+    border-style: solid;
+    border-radius: 3px;
+    border-color: rgb(149, 145, 145);
+    font-size: 15px;
+    padding: 10px;
+}
