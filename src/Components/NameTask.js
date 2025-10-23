@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import './NameTask.css'
-import { useNavigate } from 'react-router-dom'
+import { useLocation, useNavigate } from 'react-router-dom'
 
 
 const NameTask = () => {
@@ -8,7 +8,12 @@ const NameTask = () => {
 
     const [name,setName]=useState('shree')
     const [colorth,setcolorTh]=useState('yellow')
-    const [text,setText]=useState('hii')
+    const [text,setText]=useState('')
+
+
+    let location = useLocation()
+    console.log(location);
+    
 
     function namehandler(e){
         console.log(e);
@@ -56,6 +61,8 @@ const NameTask = () => {
       <div>
         <button className='log' onClick={() => window.open('/Login')}>Login</button>
         </div> */}
+
+        {location.state}
         
     </div>
   )

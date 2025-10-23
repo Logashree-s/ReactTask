@@ -16,6 +16,7 @@ const Routing = () => {
         <button>USE LOCATION</button>
       </Link>
       <button onClick={handleparams}>USE PARAMS</button>
+      {localStorage.getItem("mail")}
     </div>
   )
 }
